@@ -1,0 +1,23 @@
+# Public repo: ignore everything except the files the site needs.
+/*
+!/.gitignore
+!/.github/
+!/.python-version
+!/pyproject.toml
+!/uv.lock
+!/data/
+!/fonts/
+!/pipeline/
+!/tests/
+/data/*
+!/data/quotes.json
+!/data/cities.json
+!/data/weather.json
+/pipeline/*
+!/pipeline/build.py
+!/pipeline/layout.py
+!/pipeline/border.py
+!/pipeline/weekcal.py
+!/pipeline/daycal.py
+!/pipeline/weather.py
+__pycache__/
